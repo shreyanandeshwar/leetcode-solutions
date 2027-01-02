@@ -533,6 +533,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0175-combine-two-tables](https://github.com/shreyanandeshwar/leetcode-solutions/tree/master/0175-combine-two-tables) |
 | [0177-nth-highest-salary](https://github.com/shreyanandeshwar/leetcode-solutions/tree/master/0177-nth-highest-salary) |
 | [0181-employees-earning-more-than-their-managers](https://github.com/shreyanandeshwar/leetcode-solutions/tree/master/0181-employees-earning-more-than-their-managers) |
+| [0182-duplicate-emails](https://github.com/shreyanandeshwar/leetcode-solutions/tree/master/0182-duplicate-emails) |
 | [0577-employee-bonus](https://github.com/shreyanandeshwar/leetcode-solutions/tree/master/0577-employee-bonus) |
 | [0584-find-customer-referee](https://github.com/shreyanandeshwar/leetcode-solutions/tree/master/0584-find-customer-referee) |
 | [0595-big-countries](https://github.com/shreyanandeshwar/leetcode-solutions/tree/master/0595-big-countries) |
